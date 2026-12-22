@@ -3,7 +3,7 @@ import os
 import struct
 
 HOST = "0.0.0.0"   # Listen on all network interfaces
-PORT = 5001
+PORT = 5046
 SAVE_DIR = "received_files"
 
 os.makedirs(SAVE_DIR, exist_ok=True)

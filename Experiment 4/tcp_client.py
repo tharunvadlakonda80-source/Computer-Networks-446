@@ -3,7 +3,7 @@ import os
 import struct
 
 SERVER_HOST = "127.0.0.1"
-SERVER_PORT = 5001
+SERVER_PORT = 5046
 
 file_path = input("Enter the full path of the file to send: ").strip().strip('"')
 
